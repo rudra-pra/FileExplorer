@@ -1,0 +1,7 @@
+/file-explorer
+*.o
+*.exe
+*.out
+.vscode/
+.idea/
+build/
